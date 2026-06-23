@@ -1,0 +1,48 @@
+{
+  "congressmen": [
+    {
+      "name": "Office of the UN High Commissioner for Human Rights (OHCHR)",
+      "email": "civilsociety@ohchr.org"
+    },
+    {
+      "name": "Amnesty International",
+      "email": "contactus@amnesty.org"
+    },
+    {
+      "name": "Human Rights Watch",
+      "email": "hrwpress@hrw.org"
+    },
+    {
+      "name": "International Committee of the Red Cross (ICRC)",
+      "email": "contact@icrc.org"
+    },
+    {
+      "name": "International Federation of Red Cross and Red Crescent Societies (IFRC)",
+      "email": "media@ifrc.org"
+    },
+    {
+      "name": "United Nations High Commissioner for Refugees (UNHCR) - Pakistan",
+      "email": "pak@unhcr.org"
+    },
+    {
+      "name": "United Nations Children’s Fund (UNICEF)",
+      "email": "info@unicef.org"
+    },
+    {
+      "name": "World Food Programme (WFP)",
+      "email": "wfpinfo@un.org"
+    },
+    {
+      "name": "United Nations Resident Coordinator Office - Pakistan",
+      "email": "registry.pk@un.org"
+    },
+    {
+      "name": "UN Office for the Coordination of Humanitarian Affairs (OCHA)",
+      "email": "ocha-roap@un.org"
+    },
+    {
+      "name": "European Union Delegation to Pakistan",
+      "email": "delegation-pakistan@eeas.europa.eu"
+    }
+  ]
+}
